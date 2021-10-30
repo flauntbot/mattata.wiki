@@ -11,11 +11,11 @@ You will need dh-lua to assemble these packages ;-)
 6. If you want the rest of the deps for (this fork of) mattata, run `./install.sh`. It'll just run some apt commands. Everything should be OK :-)
 
 ## Lame ways:
-`apt install https://archive.chris-nz.com/pool/main/l/lua-telegram-bot/lua-multipart-post/lua-multipart-post_1.3-1.deb` (and the other 2 packages mentioned above: `lua-html-entities` and `lua-telegram-bot`), then jump to step 6 above
-OR
-Install the sources.list line and signing key for the repository and install from there (check `/`), then jump to step 6
-OR
-Install those 3 things by hand (in your system or in the mattata directory) or with luarocks, then jump to step 6
+* `apt install https://archive.chris-nz.com/pool/main/l/lua-telegram-bot/lua-multipart-post/lua-multipart-post_1.3-1.deb` (and the other 2 packages mentioned above: `lua-html-entities` and `lua-telegram-bot`), then jump to step 6 above
+* OR
+* Install the sources.list line and signing key for the repository and install from there (check `/`), then jump to step 6
+* OR
+* Install those 3 things by hand (in your system or in the mattata directory) or with luarocks, then jump to step 6
 
 ## BONUS
 If you want backups (eg through crontab) then you need to install the ruby gem `redis-dump`.
